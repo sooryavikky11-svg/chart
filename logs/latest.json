@@ -6,9 +6,9 @@
       "bars_fetched": 0,
       "bars_inserted": 0,
       "bars_updated": 0,
-      "duration_seconds": 24.913,
+      "duration_seconds": 185.95,
       "earliest_timestamp": null,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "error": "URLError: <urlopen error timed out>",
       "files_written": 0,
       "latest_timestamp": null,
       "name": "eurusd",
@@ -20,7 +20,7 @@
       "bars_fetched": 0,
       "bars_inserted": 0,
       "bars_updated": 0,
-      "duration_seconds": 441.216,
+      "duration_seconds": 323.855,
       "earliest_timestamp": null,
       "error": "HTTPError: HTTP Error 503: Service Unavailable",
       "files_written": 0,
@@ -31,13 +31,13 @@
       "symbol": "XAUUSD"
     },
     {
-      "bars_fetched": 9877,
-      "bars_inserted": 655,
+      "bars_fetched": 9882,
+      "bars_inserted": 0,
       "bars_updated": 0,
-      "duration_seconds": 0.608,
+      "duration_seconds": 0.364,
       "earliest_timestamp": "2026-11-26T00:00:00+00:00",
       "error": null,
-      "files_written": 1,
+      "files_written": 0,
       "latest_timestamp": "2026-12-04T22:29:00+00:00",
       "name": "eurusd",
       "provider": "yahoo",
@@ -45,10 +45,10 @@
       "symbol": "EURUSD=X"
     },
     {
-      "bars_fetched": 7078,
-      "bars_inserted": 634,
-      "bars_updated": 2826,
-      "duration_seconds": 0.51,
+      "bars_fetched": 7091,
+      "bars_inserted": 0,
+      "bars_updated": 3119,
+      "duration_seconds": 0.483,
       "earliest_timestamp": "2026-11-27T14:30:00+00:00",
       "error": null,
       "files_written": 7,
@@ -62,7 +62,7 @@
       "bars_fetched": 2626,
       "bars_inserted": 0,
       "bars_updated": 823,
-      "duration_seconds": 0.354,
+      "duration_seconds": 0.176,
       "earliest_timestamp": "2026-11-26T03:45:00+00:00",
       "error": null,
       "files_written": 7,
@@ -74,9 +74,9 @@
     },
     {
       "bars_fetched": 2879,
-      "bars_inserted": 10,
-      "bars_updated": 4,
-      "duration_seconds": 0.475,
+      "bars_inserted": 0,
+      "bars_updated": 3,
+      "duration_seconds": 0.265,
       "earliest_timestamp": "2026-11-26T03:30:00+00:00",
       "error": null,
       "files_written": 2,
@@ -87,14 +87,14 @@
       "symbol": "USDINR=X"
     }
   ],
-  "run_completed_utc": "2026-12-05T04:40:18.385478+00:00",
-  "run_started_utc": "2026-12-05T04:32:57.165807+00:00",
+  "run_completed_utc": "2026-12-06T04:11:54.160238+00:00",
+  "run_started_utc": "2026-12-06T04:06:30.300960+00:00",
   "status": "partial_failure",
   "successful_feeds": 4,
   "totals": {
-    "bars_fetched": 22460,
-    "bars_inserted": 1299,
-    "bars_updated": 3653,
-    "files_written": 17
+    "bars_fetched": 22478,
+    "bars_inserted": 0,
+    "bars_updated": 3945,
+    "files_written": 16
   }
 }
