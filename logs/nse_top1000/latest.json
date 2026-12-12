@@ -1,6 +1,6 @@
 {
-  "run_started_utc": "2026-12-11T12:12:27.021858+00:00",
-  "run_completed_utc": "2026-12-11T12:13:58.686602+00:00",
+  "run_started_utc": "2026-12-12T12:26:22.951443+00:00",
+  "run_completed_utc": "2026-12-12T12:27:37.254359+00:00",
   "requested_symbols": 1000,
   "successful_symbols": 998,
   "failed_symbols": 2,
@@ -3849,6 +3849,16 @@
     },
     {
       "rank": 385,
+      "nse_symbol": "ASTRAMICRO",
+      "yahoo_symbol": "ASTRAMICRO.NS",
+      "status": "success",
+      "bars": 2622,
+      "earliest_timestamp": "2026-12-03T03:45:00Z",
+      "latest_timestamp": "2026-12-11T10:00:00Z",
+      "error": null
+    },
+    {
+      "rank": 386,
       "nse_symbol": "PFIZER",
       "yahoo_symbol": "PFIZER.NS",
       "status": "success",
@@ -3858,7 +3868,7 @@
       "error": null
     },
     {
-      "rank": 386,
+      "rank": 387,
       "nse_symbol": "ENGINERSIN",
       "yahoo_symbol": "ENGINERSIN.NS",
       "status": "success",
@@ -3868,7 +3878,7 @@
       "error": null
     },
     {
-      "rank": 387,
+      "rank": 388,
       "nse_symbol": "ERIS",
       "yahoo_symbol": "ERIS.NS",
       "status": "success",
@@ -3878,7 +3888,7 @@
       "error": null
     },
     {
-      "rank": 388,
+      "rank": 389,
       "nse_symbol": "SUDEEPPHRM",
       "yahoo_symbol": "SUDEEPPHRM.NS",
       "status": "success",
@@ -3888,7 +3898,7 @@
       "error": null
     },
     {
-      "rank": 389,
+      "rank": 390,
       "nse_symbol": "CHOICEIN",
       "yahoo_symbol": "CHOICEIN.NS",
       "status": "success",
@@ -3898,7 +3908,7 @@
       "error": null
     },
     {
-      "rank": 390,
+      "rank": 391,
       "nse_symbol": "HONASA",
       "yahoo_symbol": "HONASA.NS",
       "status": "success",
@@ -3908,7 +3918,7 @@
       "error": null
     },
     {
-      "rank": 391,
+      "rank": 392,
       "nse_symbol": "ALIVUS",
       "yahoo_symbol": "ALIVUS.NS",
       "status": "success",
@@ -3918,7 +3928,7 @@
       "error": null
     },
     {
-      "rank": 392,
+      "rank": 393,
       "nse_symbol": "KFINTECH",
       "yahoo_symbol": "KFINTECH.NS",
       "status": "success",
@@ -3928,7 +3938,7 @@
       "error": null
     },
     {
-      "rank": 393,
+      "rank": 394,
       "nse_symbol": "JSWCEMENT",
       "yahoo_symbol": "JSWCEMENT.NS",
       "status": "success",
@@ -3938,21 +3948,11 @@
       "error": null
     },
     {
-      "rank": 394,
+      "rank": 395,
       "nse_symbol": "MOLBIO",
       "yahoo_symbol": "MOLBIO.NS",
       "status": "success",
       "bars": 2550,
-      "earliest_timestamp": "2026-12-03T03:45:00Z",
-      "latest_timestamp": "2026-12-11T10:00:00Z",
-      "error": null
-    },
-    {
-      "rank": 395,
-      "nse_symbol": "ASTRAMICRO",
-      "yahoo_symbol": "ASTRAMICRO.NS",
-      "status": "success",
-      "bars": 2622,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4229,6 +4229,16 @@
     },
     {
       "rank": 423,
+      "nse_symbol": "SKYGOLD",
+      "yahoo_symbol": "SKYGOLD.NS",
+      "status": "success",
+      "bars": 2625,
+      "earliest_timestamp": "2026-12-03T03:45:00Z",
+      "latest_timestamp": "2026-12-11T10:00:00Z",
+      "error": null
+    },
+    {
+      "rank": 424,
       "nse_symbol": "CREDITACC",
       "yahoo_symbol": "CREDITACC.NS",
       "status": "success",
@@ -4238,7 +4248,7 @@
       "error": null
     },
     {
-      "rank": 424,
+      "rank": 425,
       "nse_symbol": "RATNAMANI",
       "yahoo_symbol": "RATNAMANI.NS",
       "status": "success",
@@ -4248,7 +4258,7 @@
       "error": null
     },
     {
-      "rank": 425,
+      "rank": 426,
       "nse_symbol": "NAVA",
       "yahoo_symbol": "NAVA.NS",
       "status": "success",
@@ -4258,7 +4268,7 @@
       "error": null
     },
     {
-      "rank": 426,
+      "rank": 427,
       "nse_symbol": "KPITTECH",
       "yahoo_symbol": "KPITTECH.NS",
       "status": "success",
@@ -4268,7 +4278,7 @@
       "error": null
     },
     {
-      "rank": 427,
+      "rank": 428,
       "nse_symbol": "ASTRAZEN",
       "yahoo_symbol": "ASTRAZEN.NS",
       "status": "success",
@@ -4278,7 +4288,7 @@
       "error": null
     },
     {
-      "rank": 428,
+      "rank": 429,
       "nse_symbol": "VTL",
       "yahoo_symbol": "VTL.NS",
       "status": "success",
@@ -4288,7 +4298,7 @@
       "error": null
     },
     {
-      "rank": 429,
+      "rank": 430,
       "nse_symbol": "PRIVISCL",
       "yahoo_symbol": "PRIVISCL.NS",
       "status": "success",
@@ -4298,7 +4308,7 @@
       "error": null
     },
     {
-      "rank": 430,
+      "rank": 431,
       "nse_symbol": "JINDALSAW",
       "yahoo_symbol": "JINDALSAW.NS",
       "status": "success",
@@ -4308,7 +4318,7 @@
       "error": null
     },
     {
-      "rank": 431,
+      "rank": 432,
       "nse_symbol": "SEDEMAC",
       "yahoo_symbol": "SEDEMAC.NS",
       "status": "success",
@@ -4318,7 +4328,7 @@
       "error": null
     },
     {
-      "rank": 432,
+      "rank": 433,
       "nse_symbol": "SHREEJISPG",
       "yahoo_symbol": "SHREEJISPG.NS",
       "status": "success",
@@ -4328,7 +4338,7 @@
       "error": null
     },
     {
-      "rank": 433,
+      "rank": 434,
       "nse_symbol": "CEATLTD",
       "yahoo_symbol": "CEATLTD.NS",
       "status": "success",
@@ -4338,7 +4348,7 @@
       "error": null
     },
     {
-      "rank": 434,
+      "rank": 435,
       "nse_symbol": "BAYERCROP",
       "yahoo_symbol": "BAYERCROP.NS",
       "status": "success",
@@ -4348,7 +4358,7 @@
       "error": null
     },
     {
-      "rank": 435,
+      "rank": 436,
       "nse_symbol": "CLEANMAX",
       "yahoo_symbol": "CLEANMAX.NS",
       "status": "success",
@@ -4358,7 +4368,7 @@
       "error": null
     },
     {
-      "rank": 436,
+      "rank": 437,
       "nse_symbol": "TRAVELFOOD",
       "yahoo_symbol": "TRAVELFOOD.NS",
       "status": "success",
@@ -4368,7 +4378,7 @@
       "error": null
     },
     {
-      "rank": 437,
+      "rank": 438,
       "nse_symbol": "CIEINDIA",
       "yahoo_symbol": "CIEINDIA.NS",
       "status": "success",
@@ -4378,7 +4388,7 @@
       "error": null
     },
     {
-      "rank": 438,
+      "rank": 439,
       "nse_symbol": "ATUL",
       "yahoo_symbol": "ATUL.NS",
       "status": "success",
@@ -4388,7 +4398,7 @@
       "error": null
     },
     {
-      "rank": 439,
+      "rank": 440,
       "nse_symbol": "FRACTAL",
       "yahoo_symbol": "FRACTAL.NS",
       "status": "success",
@@ -4398,7 +4408,7 @@
       "error": null
     },
     {
-      "rank": 440,
+      "rank": 441,
       "nse_symbol": "SOUTHBANK",
       "yahoo_symbol": "SOUTHBANK.NS",
       "status": "success",
@@ -4408,7 +4418,7 @@
       "error": null
     },
     {
-      "rank": 441,
+      "rank": 442,
       "nse_symbol": "IFCI",
       "yahoo_symbol": "IFCI.NS",
       "status": "success",
@@ -4418,7 +4428,7 @@
       "error": null
     },
     {
-      "rank": 442,
+      "rank": 443,
       "nse_symbol": "ECLERX",
       "yahoo_symbol": "ECLERX.NS",
       "status": "success",
@@ -4428,7 +4438,7 @@
       "error": null
     },
     {
-      "rank": 443,
+      "rank": 444,
       "nse_symbol": "BALRAMCHIN",
       "yahoo_symbol": "BALRAMCHIN.NS",
       "status": "success",
@@ -4438,7 +4448,7 @@
       "error": null
     },
     {
-      "rank": 444,
+      "rank": 445,
       "nse_symbol": "TRITURBINE",
       "yahoo_symbol": "TRITURBINE.NS",
       "status": "success",
@@ -4448,7 +4458,7 @@
       "error": null
     },
     {
-      "rank": 445,
+      "rank": 446,
       "nse_symbol": "PGIL",
       "yahoo_symbol": "PGIL.NS",
       "status": "success",
@@ -4458,7 +4468,7 @@
       "error": null
     },
     {
-      "rank": 446,
+      "rank": 447,
       "nse_symbol": "LTFOODS",
       "yahoo_symbol": "LTFOODS.NS",
       "status": "success",
@@ -4468,7 +4478,7 @@
       "error": null
     },
     {
-      "rank": 447,
+      "rank": 448,
       "nse_symbol": "GPIL",
       "yahoo_symbol": "GPIL.NS",
       "status": "success",
@@ -4478,7 +4488,7 @@
       "error": null
     },
     {
-      "rank": 448,
+      "rank": 449,
       "nse_symbol": "PARADEEP",
       "yahoo_symbol": "PARADEEP.NS",
       "status": "success",
@@ -4488,7 +4498,7 @@
       "error": null
     },
     {
-      "rank": 449,
+      "rank": 450,
       "nse_symbol": "ARVIND",
       "yahoo_symbol": "ARVIND.NS",
       "status": "success",
@@ -4498,7 +4508,7 @@
       "error": null
     },
     {
-      "rank": 450,
+      "rank": 451,
       "nse_symbol": "AVALON",
       "yahoo_symbol": "AVALON.NS",
       "status": "success",
@@ -4508,7 +4518,7 @@
       "error": null
     },
     {
-      "rank": 451,
+      "rank": 452,
       "nse_symbol": "AKUMS",
       "yahoo_symbol": "AKUMS.NS",
       "status": "success",
@@ -4518,7 +4528,7 @@
       "error": null
     },
     {
-      "rank": 452,
+      "rank": 453,
       "nse_symbol": "PCJEWELLER",
       "yahoo_symbol": "PCJEWELLER.NS",
       "status": "success",
@@ -4528,7 +4538,7 @@
       "error": null
     },
     {
-      "rank": 453,
+      "rank": 454,
       "nse_symbol": "QPOWER",
       "yahoo_symbol": "QPOWER.NS",
       "status": "success",
@@ -4538,7 +4548,7 @@
       "error": null
     },
     {
-      "rank": 454,
+      "rank": 455,
       "nse_symbol": "DOMS",
       "yahoo_symbol": "DOMS.NS",
       "status": "success",
@@ -4548,7 +4558,7 @@
       "error": null
     },
     {
-      "rank": 455,
+      "rank": 456,
       "nse_symbol": "CHAMBLFERT",
       "yahoo_symbol": "CHAMBLFERT.NS",
       "status": "success",
@@ -4558,7 +4568,7 @@
       "error": null
     },
     {
-      "rank": 456,
+      "rank": 457,
       "nse_symbol": "BHARATCOAL",
       "yahoo_symbol": "BHARATCOAL.NS",
       "status": "success",
@@ -4568,7 +4578,7 @@
       "error": null
     },
     {
-      "rank": 457,
+      "rank": 458,
       "nse_symbol": "SOBHA",
       "yahoo_symbol": "SOBHA.NS",
       "status": "success",
@@ -4578,7 +4588,7 @@
       "error": null
     },
     {
-      "rank": 458,
+      "rank": 459,
       "nse_symbol": "CMPDI",
       "yahoo_symbol": "CMPDI.NS",
       "status": "success",
@@ -4588,7 +4598,7 @@
       "error": null
     },
     {
-      "rank": 459,
+      "rank": 460,
       "nse_symbol": "GMDCLTD",
       "yahoo_symbol": "GMDCLTD.NS",
       "status": "success",
@@ -4598,7 +4608,7 @@
       "error": null
     },
     {
-      "rank": 460,
+      "rank": 461,
       "nse_symbol": "JNPR",
       "yahoo_symbol": "JNPR.NS",
       "status": "success",
@@ -4608,21 +4618,11 @@
       "error": null
     },
     {
-      "rank": 461,
+      "rank": 462,
       "nse_symbol": "TI",
       "yahoo_symbol": "TI.NS",
       "status": "success",
       "bars": 2604,
-      "earliest_timestamp": "2026-12-03T03:45:00Z",
-      "latest_timestamp": "2026-12-11T10:00:00Z",
-      "error": null
-    },
-    {
-      "rank": 462,
-      "nse_symbol": "SKYGOLD",
-      "yahoo_symbol": "SKYGOLD.NS",
-      "status": "success",
-      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5289,6 +5289,16 @@
     },
     {
       "rank": 529,
+      "nse_symbol": "UJJIVANSFB",
+      "yahoo_symbol": "UJJIVANSFB.NS",
+      "status": "success",
+      "bars": 2599,
+      "earliest_timestamp": "2026-12-03T03:45:00Z",
+      "latest_timestamp": "2026-12-11T10:00:00Z",
+      "error": null
+    },
+    {
+      "rank": 530,
       "nse_symbol": "SYMBIOTEC",
       "yahoo_symbol": "SYMBIOTEC.NS",
       "status": "success",
@@ -5298,7 +5308,7 @@
       "error": null
     },
     {
-      "rank": 530,
+      "rank": 531,
       "nse_symbol": "JMFINANCIL",
       "yahoo_symbol": "JMFINANCIL.NS",
       "status": "success",
@@ -5308,7 +5318,7 @@
       "error": null
     },
     {
-      "rank": 531,
+      "rank": 532,
       "nse_symbol": "FIVESTAR",
       "yahoo_symbol": "FIVESTAR.NS",
       "status": "success",
@@ -5318,7 +5328,7 @@
       "error": null
     },
     {
-      "rank": 532,
+      "rank": 533,
       "nse_symbol": "WHIRLPOOL",
       "yahoo_symbol": "WHIRLPOOL.NS",
       "status": "success",
@@ -5328,21 +5338,11 @@
       "error": null
     },
     {
-      "rank": 533,
+      "rank": 534,
       "nse_symbol": "VIYASH",
       "yahoo_symbol": "VIYASH.NS",
       "status": "success",
       "bars": 2618,
-      "earliest_timestamp": "2026-12-03T03:45:00Z",
-      "latest_timestamp": "2026-12-11T10:00:00Z",
-      "error": null
-    },
-    {
-      "rank": 534,
-      "nse_symbol": "UJJIVANSFB",
-      "yahoo_symbol": "UJJIVANSFB.NS",
-      "status": "success",
-      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
