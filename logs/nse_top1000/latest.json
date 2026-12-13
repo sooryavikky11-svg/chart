@@ -1,10 +1,10 @@
 {
-  "run_started_utc": "2026-12-12T12:26:22.951443+00:00",
-  "run_completed_utc": "2026-12-12T12:27:37.254359+00:00",
+  "run_started_utc": "2026-12-13T10:19:01.972580+00:00",
+  "run_completed_utc": "2026-12-13T10:20:31.083857+00:00",
   "requested_symbols": 1000,
   "successful_symbols": 998,
   "failed_symbols": 2,
-  "total_bars": 2318924,
+  "total_bars": 2319322,
   "universe_method": "Current Screener top-stocks ranking sorted by market capitalization, intersected with the official NSE EQ-series symbol master.",
   "results": [
     {
@@ -232,7 +232,7 @@
       "nse_symbol": "ADANIPOWER",
       "yahoo_symbol": "ADANIPOWER.NS",
       "status": "success",
-      "bars": 2596,
+      "bars": 2597,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -372,7 +372,7 @@
       "nse_symbol": "DMART",
       "yahoo_symbol": "DMART.NS",
       "status": "success",
-      "bars": 2595,
+      "bars": 2596,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -482,7 +482,7 @@
       "nse_symbol": "ADANIGREEN",
       "yahoo_symbol": "ADANIGREEN.NS",
       "status": "success",
-      "bars": 2598,
+      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -512,7 +512,7 @@
       "nse_symbol": "SOLARINDS",
       "yahoo_symbol": "SOLARINDS.NS",
       "status": "success",
-      "bars": 2596,
+      "bars": 2597,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -832,7 +832,7 @@
       "nse_symbol": "ZYDUSLIFE",
       "yahoo_symbol": "ZYDUSLIFE.NS",
       "status": "success",
-      "bars": 2597,
+      "bars": 2598,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -872,7 +872,7 @@
       "nse_symbol": "CGPOWER",
       "yahoo_symbol": "CGPOWER.NS",
       "status": "success",
-      "bars": 2597,
+      "bars": 2598,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1292,7 +1292,7 @@
       "nse_symbol": "SHREECEM",
       "yahoo_symbol": "SHREECEM.NS",
       "status": "success",
-      "bars": 2301,
+      "bars": 2302,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1372,7 +1372,7 @@
       "nse_symbol": "OFSS",
       "yahoo_symbol": "OFSS.NS",
       "status": "success",
-      "bars": 2597,
+      "bars": 2598,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1502,7 +1502,7 @@
       "nse_symbol": "BHARTIHEXA",
       "yahoo_symbol": "BHARTIHEXA.NS",
       "status": "success",
-      "bars": 2508,
+      "bars": 2509,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -1552,7 +1552,7 @@
       "nse_symbol": "DABUR",
       "yahoo_symbol": "DABUR.NS",
       "status": "success",
-      "bars": 2598,
+      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1612,7 +1612,7 @@
       "nse_symbol": "NTPCGREEN",
       "yahoo_symbol": "NTPCGREEN.NS",
       "status": "success",
-      "bars": 2622,
+      "bars": 2623,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1722,7 +1722,7 @@
       "nse_symbol": "APARINDS",
       "yahoo_symbol": "APARINDS.NS",
       "status": "success",
-      "bars": 2598,
+      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1742,7 +1742,7 @@
       "nse_symbol": "ALKEM",
       "yahoo_symbol": "ALKEM.NS",
       "status": "success",
-      "bars": 2529,
+      "bars": 2530,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1752,7 +1752,7 @@
       "nse_symbol": "IOB",
       "yahoo_symbol": "IOB.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1772,7 +1772,7 @@
       "nse_symbol": "ATGL",
       "yahoo_symbol": "ATGL.NS",
       "status": "success",
-      "bars": 2594,
+      "bars": 2595,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1782,7 +1782,7 @@
       "nse_symbol": "GICRE",
       "yahoo_symbol": "GICRE.NS",
       "status": "success",
-      "bars": 2475,
+      "bars": 2476,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -1812,7 +1812,7 @@
       "nse_symbol": "NAVINFLUOR",
       "yahoo_symbol": "NAVINFLUOR.NS",
       "status": "success",
-      "bars": 2598,
+      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1822,7 +1822,7 @@
       "nse_symbol": "ABBOTINDIA",
       "yahoo_symbol": "ABBOTINDIA.NS",
       "status": "success",
-      "bars": 2155,
+      "bars": 2157,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -1842,7 +1842,7 @@
       "nse_symbol": "JSL",
       "yahoo_symbol": "JSL.NS",
       "status": "success",
-      "bars": 2597,
+      "bars": 2598,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -1862,7 +1862,7 @@
       "nse_symbol": "SCHAEFFLER",
       "yahoo_symbol": "SCHAEFFLER.NS",
       "status": "success",
-      "bars": 2411,
+      "bars": 2412,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -1902,7 +1902,7 @@
       "nse_symbol": "MRF",
       "yahoo_symbol": "MRF.NS",
       "status": "success",
-      "bars": 2085,
+      "bars": 2086,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2002,7 +2002,7 @@
       "nse_symbol": "TATACOMM",
       "yahoo_symbol": "TATACOMM.NS",
       "status": "success",
-      "bars": 2489,
+      "bars": 2490,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2012,7 +2012,7 @@
       "nse_symbol": "GLAXO",
       "yahoo_symbol": "GLAXO.NS",
       "status": "success",
-      "bars": 2510,
+      "bars": 2511,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2022,7 +2022,7 @@
       "nse_symbol": "POONAWALLA",
       "yahoo_symbol": "POONAWALLA.NS",
       "status": "success",
-      "bars": 2615,
+      "bars": 2616,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2052,7 +2052,7 @@
       "nse_symbol": "SUNDARMFIN",
       "yahoo_symbol": "SUNDARMFIN.NS",
       "status": "success",
-      "bars": 2253,
+      "bars": 2254,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2062,7 +2062,7 @@
       "nse_symbol": "COLPAL",
       "yahoo_symbol": "COLPAL.NS",
       "status": "success",
-      "bars": 2592,
+      "bars": 2593,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2242,7 +2242,7 @@
       "nse_symbol": "VOLTAS",
       "yahoo_symbol": "VOLTAS.NS",
       "status": "success",
-      "bars": 2593,
+      "bars": 2594,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2252,7 +2252,7 @@
       "nse_symbol": "ANANDRATHI",
       "yahoo_symbol": "ANANDRATHI.NS",
       "status": "success",
-      "bars": 2586,
+      "bars": 2587,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2322,7 +2322,7 @@
       "nse_symbol": "SUPREMEIND",
       "yahoo_symbol": "SUPREMEIND.NS",
       "status": "success",
-      "bars": 2557,
+      "bars": 2558,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2352,7 +2352,7 @@
       "nse_symbol": "WOCKPHARMA",
       "yahoo_symbol": "WOCKPHARMA.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2362,7 +2362,7 @@
       "nse_symbol": "SHYAMMETL",
       "yahoo_symbol": "SHYAMMETL.NS",
       "status": "success",
-      "bars": 2611,
+      "bars": 2612,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2392,7 +2392,7 @@
       "nse_symbol": "PATANJALI",
       "yahoo_symbol": "PATANJALI.NS",
       "status": "success",
-      "bars": 2501,
+      "bars": 2502,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2402,7 +2402,7 @@
       "nse_symbol": "BLUESTARCO",
       "yahoo_symbol": "BLUESTARCO.NS",
       "status": "success",
-      "bars": 2528,
+      "bars": 2529,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2442,7 +2442,7 @@
       "nse_symbol": "GODREJIND",
       "yahoo_symbol": "GODREJIND.NS",
       "status": "success",
-      "bars": 2137,
+      "bars": 2138,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2502,7 +2502,7 @@
       "nse_symbol": "UBL",
       "yahoo_symbol": "UBL.NS",
       "status": "success",
-      "bars": 2477,
+      "bars": 2478,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2572,7 +2572,7 @@
       "nse_symbol": "NUVAMA",
       "yahoo_symbol": "NUVAMA.NS",
       "status": "success",
-      "bars": 2592,
+      "bars": 2593,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2602,7 +2602,7 @@
       "nse_symbol": "THERMAX",
       "yahoo_symbol": "THERMAX.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2612,7 +2612,7 @@
       "nse_symbol": "TATAINVEST",
       "yahoo_symbol": "TATAINVEST.NS",
       "status": "success",
-      "bars": 2604,
+      "bars": 2605,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2672,7 +2672,7 @@
       "nse_symbol": "ASAHIINDIA",
       "yahoo_symbol": "ASAHIINDIA.NS",
       "status": "success",
-      "bars": 2282,
+      "bars": 2283,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2682,7 +2682,7 @@
       "nse_symbol": "NLCINDIA",
       "yahoo_symbol": "NLCINDIA.NS",
       "status": "success",
-      "bars": 2615,
+      "bars": 2616,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2692,7 +2692,7 @@
       "nse_symbol": "CONCOR",
       "yahoo_symbol": "CONCOR.NS",
       "status": "success",
-      "bars": 2598,
+      "bars": 2599,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2732,7 +2732,7 @@
       "nse_symbol": "HEXT",
       "yahoo_symbol": "HEXT.NS",
       "status": "success",
-      "bars": 2528,
+      "bars": 2529,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2802,7 +2802,7 @@
       "nse_symbol": "ACMESOLAR",
       "yahoo_symbol": "ACMESOLAR.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2922,7 +2922,7 @@
       "nse_symbol": "CHOLAHLDNG",
       "yahoo_symbol": "CHOLAHLDNG.NS",
       "status": "success",
-      "bars": 2448,
+      "bars": 2450,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2932,7 +2932,7 @@
       "nse_symbol": "SCHNEIDER",
       "yahoo_symbol": "SCHNEIDER.NS",
       "status": "success",
-      "bars": 2586,
+      "bars": 2587,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -2952,7 +2952,7 @@
       "nse_symbol": "DALBHARAT",
       "yahoo_symbol": "DALBHARAT.NS",
       "status": "success",
-      "bars": 2577,
+      "bars": 2578,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -2992,7 +2992,7 @@
       "nse_symbol": "HONAUT",
       "yahoo_symbol": "HONAUT.NS",
       "status": "success",
-      "bars": 1462,
+      "bars": 1463,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3032,7 +3032,7 @@
       "nse_symbol": "THELEELA",
       "yahoo_symbol": "THELEELA.NS",
       "status": "success",
-      "bars": 2625,
+      "bars": 2626,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3052,7 +3052,7 @@
       "nse_symbol": "TVSHLTD",
       "yahoo_symbol": "TVSHLTD.NS",
       "status": "success",
-      "bars": 1098,
+      "bars": 1099,
       "earliest_timestamp": "2026-12-03T03:51:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3092,7 +3092,7 @@
       "nse_symbol": "NIACL",
       "yahoo_symbol": "NIACL.NS",
       "status": "success",
-      "bars": 2441,
+      "bars": 2442,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3122,7 +3122,7 @@
       "nse_symbol": "CGCL",
       "yahoo_symbol": "CGCL.NS",
       "status": "success",
-      "bars": 2617,
+      "bars": 2619,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3132,7 +3132,7 @@
       "nse_symbol": "SUNTV",
       "yahoo_symbol": "SUNTV.NS",
       "status": "success",
-      "bars": 2453,
+      "bars": 2454,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3252,7 +3252,7 @@
       "nse_symbol": "PGHH",
       "yahoo_symbol": "PGHH.NS",
       "status": "success",
-      "bars": 2055,
+      "bars": 2056,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3272,7 +3272,7 @@
       "nse_symbol": "AFFLE",
       "yahoo_symbol": "AFFLE.NS",
       "status": "success",
-      "bars": 2593,
+      "bars": 2594,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3282,7 +3282,7 @@
       "nse_symbol": "ACC",
       "yahoo_symbol": "ACC.NS",
       "status": "success",
-      "bars": 2516,
+      "bars": 2517,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3332,7 +3332,7 @@
       "nse_symbol": "DEEPAKNTR",
       "yahoo_symbol": "DEEPAKNTR.NS",
       "status": "success",
-      "bars": 2584,
+      "bars": 2585,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3362,7 +3362,7 @@
       "nse_symbol": "AWL",
       "yahoo_symbol": "AWL.NS",
       "status": "success",
-      "bars": 2619,
+      "bars": 2620,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3392,7 +3392,7 @@
       "nse_symbol": "FSL",
       "yahoo_symbol": "FSL.NS",
       "status": "success",
-      "bars": 2582,
+      "bars": 2583,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3452,7 +3452,7 @@
       "nse_symbol": "CUB",
       "yahoo_symbol": "CUB.NS",
       "status": "success",
-      "bars": 2597,
+      "bars": 2598,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3462,7 +3462,7 @@
       "nse_symbol": "FINEORG",
       "yahoo_symbol": "FINEORG.NS",
       "status": "success",
-      "bars": 2417,
+      "bars": 2419,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3482,7 +3482,7 @@
       "nse_symbol": "APLLTD",
       "yahoo_symbol": "APLLTD.NS",
       "status": "success",
-      "bars": 2552,
+      "bars": 2553,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3532,7 +3532,7 @@
       "nse_symbol": "IRB",
       "yahoo_symbol": "IRB.NS",
       "status": "success",
-      "bars": 2625,
+      "bars": 2626,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3552,7 +3552,7 @@
       "nse_symbol": "CHALET",
       "yahoo_symbol": "CHALET.NS",
       "status": "success",
-      "bars": 2371,
+      "bars": 2372,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3582,7 +3582,7 @@
       "nse_symbol": "CASTROLIND",
       "yahoo_symbol": "CASTROLIND.NS",
       "status": "success",
-      "bars": 2623,
+      "bars": 2624,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3642,7 +3642,7 @@
       "nse_symbol": "RAMCOCEM",
       "yahoo_symbol": "RAMCOCEM.NS",
       "status": "success",
-      "bars": 2158,
+      "bars": 2159,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3662,7 +3662,7 @@
       "nse_symbol": "AADHARHFC",
       "yahoo_symbol": "AADHARHFC.NS",
       "status": "success",
-      "bars": 2268,
+      "bars": 2269,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3672,7 +3672,7 @@
       "nse_symbol": "AGARWALEYE",
       "yahoo_symbol": "AGARWALEYE.NS",
       "status": "success",
-      "bars": 2447,
+      "bars": 2448,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3802,7 +3802,7 @@
       "nse_symbol": "SUMICHEM",
       "yahoo_symbol": "SUMICHEM.NS",
       "status": "success",
-      "bars": 2363,
+      "bars": 2364,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3822,7 +3822,7 @@
       "nse_symbol": "SHILPAMED",
       "yahoo_symbol": "SHILPAMED.NS",
       "status": "success",
-      "bars": 2625,
+      "bars": 2626,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3832,7 +3832,7 @@
       "nse_symbol": "CHENNPETRO",
       "yahoo_symbol": "CHENNPETRO.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3852,7 +3852,7 @@
       "nse_symbol": "ASTRAMICRO",
       "yahoo_symbol": "ASTRAMICRO.NS",
       "status": "success",
-      "bars": 2622,
+      "bars": 2623,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3882,7 +3882,7 @@
       "nse_symbol": "ERIS",
       "yahoo_symbol": "ERIS.NS",
       "status": "success",
-      "bars": 2016,
+      "bars": 2017,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -3902,7 +3902,7 @@
       "nse_symbol": "CHOICEIN",
       "yahoo_symbol": "CHOICEIN.NS",
       "status": "success",
-      "bars": 2235,
+      "bars": 2236,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3922,7 +3922,7 @@
       "nse_symbol": "ALIVUS",
       "yahoo_symbol": "ALIVUS.NS",
       "status": "success",
-      "bars": 2545,
+      "bars": 2547,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3952,7 +3952,7 @@
       "nse_symbol": "MOLBIO",
       "yahoo_symbol": "MOLBIO.NS",
       "status": "success",
-      "bars": 2550,
+      "bars": 2551,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -3992,7 +3992,7 @@
       "nse_symbol": "VIJAYA",
       "yahoo_symbol": "VIJAYA.NS",
       "status": "success",
-      "bars": 2479,
+      "bars": 2480,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4002,7 +4002,7 @@
       "nse_symbol": "CESC",
       "yahoo_symbol": "CESC.NS",
       "status": "success",
-      "bars": 2623,
+      "bars": 2624,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4022,7 +4022,7 @@
       "nse_symbol": "CORONA",
       "yahoo_symbol": "CORONA.NS",
       "status": "success",
-      "bars": 2438,
+      "bars": 2439,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4042,7 +4042,7 @@
       "nse_symbol": "ANURAS",
       "yahoo_symbol": "ANURAS.NS",
       "status": "success",
-      "bars": 2514,
+      "bars": 2516,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4052,7 +4052,7 @@
       "nse_symbol": "SHAILY",
       "yahoo_symbol": "SHAILY.NS",
       "status": "success",
-      "bars": 2604,
+      "bars": 2605,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4062,7 +4062,7 @@
       "nse_symbol": "ANANTRAJ",
       "yahoo_symbol": "ANANTRAJ.NS",
       "status": "success",
-      "bars": 2619,
+      "bars": 2620,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4092,7 +4092,7 @@
       "nse_symbol": "CYIENT",
       "yahoo_symbol": "CYIENT.NS",
       "status": "success",
-      "bars": 2625,
+      "bars": 2626,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4102,7 +4102,7 @@
       "nse_symbol": "GRAPHITE",
       "yahoo_symbol": "GRAPHITE.NS",
       "status": "success",
-      "bars": 2563,
+      "bars": 2564,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4112,7 +4112,7 @@
       "nse_symbol": "NATCOPHARM",
       "yahoo_symbol": "NATCOPHARM.NS",
       "status": "success",
-      "bars": 2621,
+      "bars": 2622,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4142,7 +4142,7 @@
       "nse_symbol": "ACE",
       "yahoo_symbol": "ACE.NS",
       "status": "success",
-      "bars": 2604,
+      "bars": 2606,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4152,7 +4152,7 @@
       "nse_symbol": "CAPLIPOINT",
       "yahoo_symbol": "CAPLIPOINT.NS",
       "status": "success",
-      "bars": 2499,
+      "bars": 2500,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4182,7 +4182,7 @@
       "nse_symbol": "SARDAEN",
       "yahoo_symbol": "SARDAEN.NS",
       "status": "success",
-      "bars": 2400,
+      "bars": 2401,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4192,7 +4192,7 @@
       "nse_symbol": "PSB",
       "yahoo_symbol": "PSB.NS",
       "status": "success",
-      "bars": 2430,
+      "bars": 2431,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4222,7 +4222,7 @@
       "nse_symbol": "KANSAINER",
       "yahoo_symbol": "KANSAINER.NS",
       "status": "success",
-      "bars": 1927,
+      "bars": 1928,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4242,7 +4242,7 @@
       "nse_symbol": "CREDITACC",
       "yahoo_symbol": "CREDITACC.NS",
       "status": "success",
-      "bars": 2622,
+      "bars": 2623,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4262,7 +4262,7 @@
       "nse_symbol": "NAVA",
       "yahoo_symbol": "NAVA.NS",
       "status": "success",
-      "bars": 2060,
+      "bars": 2061,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4282,7 +4282,7 @@
       "nse_symbol": "ASTRAZEN",
       "yahoo_symbol": "ASTRAZEN.NS",
       "status": "success",
-      "bars": 1508,
+      "bars": 1509,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4292,7 +4292,7 @@
       "nse_symbol": "VTL",
       "yahoo_symbol": "VTL.NS",
       "status": "success",
-      "bars": 2189,
+      "bars": 2190,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4332,7 +4332,7 @@
       "nse_symbol": "SHREEJISPG",
       "yahoo_symbol": "SHREEJISPG.NS",
       "status": "success",
-      "bars": 2425,
+      "bars": 2427,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4352,7 +4352,7 @@
       "nse_symbol": "BAYERCROP",
       "yahoo_symbol": "BAYERCROP.NS",
       "status": "success",
-      "bars": 2322,
+      "bars": 2323,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4362,7 +4362,7 @@
       "nse_symbol": "CLEANMAX",
       "yahoo_symbol": "CLEANMAX.NS",
       "status": "success",
-      "bars": 2448,
+      "bars": 2449,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4372,7 +4372,7 @@
       "nse_symbol": "TRAVELFOOD",
       "yahoo_symbol": "TRAVELFOOD.NS",
       "status": "success",
-      "bars": 1878,
+      "bars": 1879,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4382,7 +4382,7 @@
       "nse_symbol": "CIEINDIA",
       "yahoo_symbol": "CIEINDIA.NS",
       "status": "success",
-      "bars": 2386,
+      "bars": 2388,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4392,7 +4392,7 @@
       "nse_symbol": "ATUL",
       "yahoo_symbol": "ATUL.NS",
       "status": "success",
-      "bars": 2169,
+      "bars": 2171,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4402,7 +4402,7 @@
       "nse_symbol": "FRACTAL",
       "yahoo_symbol": "FRACTAL.NS",
       "status": "success",
-      "bars": 2501,
+      "bars": 2502,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4462,7 +4462,7 @@
       "nse_symbol": "PGIL",
       "yahoo_symbol": "PGIL.NS",
       "status": "success",
-      "bars": 2546,
+      "bars": 2547,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4482,7 +4482,7 @@
       "nse_symbol": "GPIL",
       "yahoo_symbol": "GPIL.NS",
       "status": "success",
-      "bars": 2457,
+      "bars": 2459,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4552,7 +4552,7 @@
       "nse_symbol": "DOMS",
       "yahoo_symbol": "DOMS.NS",
       "status": "success",
-      "bars": 2238,
+      "bars": 2239,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4562,7 +4562,7 @@
       "nse_symbol": "CHAMBLFERT",
       "yahoo_symbol": "CHAMBLFERT.NS",
       "status": "success",
-      "bars": 2586,
+      "bars": 2587,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4592,7 +4592,7 @@
       "nse_symbol": "CMPDI",
       "yahoo_symbol": "CMPDI.NS",
       "status": "success",
-      "bars": 2519,
+      "bars": 2521,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4622,7 +4622,7 @@
       "nse_symbol": "TI",
       "yahoo_symbol": "TI.NS",
       "status": "success",
-      "bars": 2604,
+      "bars": 2606,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4642,7 +4642,7 @@
       "nse_symbol": "DCMSHRIRAM",
       "yahoo_symbol": "DCMSHRIRAM.NS",
       "status": "success",
-      "bars": 1448,
+      "bars": 1449,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4652,7 +4652,7 @@
       "nse_symbol": "SKFINDUS",
       "yahoo_symbol": "SKFINDUS.NS",
       "status": "success",
-      "bars": 1593,
+      "bars": 1594,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4682,7 +4682,7 @@
       "nse_symbol": "CENTURYPLY",
       "yahoo_symbol": "CENTURYPLY.NS",
       "status": "success",
-      "bars": 2094,
+      "bars": 2096,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4692,7 +4692,7 @@
       "nse_symbol": "GALLANTT",
       "yahoo_symbol": "GALLANTT.NS",
       "status": "success",
-      "bars": 1875,
+      "bars": 1876,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4702,7 +4702,7 @@
       "nse_symbol": "NIVABUPA",
       "yahoo_symbol": "NIVABUPA.NS",
       "status": "success",
-      "bars": 2365,
+      "bars": 2367,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4742,7 +4742,7 @@
       "nse_symbol": "RAINBOW",
       "yahoo_symbol": "RAINBOW.NS",
       "status": "success",
-      "bars": 2473,
+      "bars": 2475,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4792,7 +4792,7 @@
       "nse_symbol": "NUVOCO",
       "yahoo_symbol": "NUVOCO.NS",
       "status": "success",
-      "bars": 2317,
+      "bars": 2318,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4812,7 +4812,7 @@
       "nse_symbol": "SPLPETRO",
       "yahoo_symbol": "SPLPETRO.NS",
       "status": "success",
-      "bars": 1236,
+      "bars": 1237,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4832,7 +4832,7 @@
       "nse_symbol": "KIRLOSBROS",
       "yahoo_symbol": "KIRLOSBROS.NS",
       "status": "success",
-      "bars": 1846,
+      "bars": 1847,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4842,7 +4842,7 @@
       "nse_symbol": "VARROC",
       "yahoo_symbol": "VARROC.NS",
       "status": "success",
-      "bars": 2409,
+      "bars": 2411,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4862,7 +4862,7 @@
       "nse_symbol": "BIKAJI",
       "yahoo_symbol": "BIKAJI.NS",
       "status": "success",
-      "bars": 1955,
+      "bars": 1956,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4912,7 +4912,7 @@
       "nse_symbol": "AMAGI",
       "yahoo_symbol": "AMAGI.NS",
       "status": "success",
-      "bars": 2064,
+      "bars": 2065,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4932,7 +4932,7 @@
       "nse_symbol": "SIGNATURE",
       "yahoo_symbol": "SIGNATURE.NS",
       "status": "success",
-      "bars": 2327,
+      "bars": 2328,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -4952,7 +4952,7 @@
       "nse_symbol": "VENTIVE",
       "yahoo_symbol": "VENTIVE.NS",
       "status": "success",
-      "bars": 836,
+      "bars": 837,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4972,7 +4972,7 @@
       "nse_symbol": "TEGA",
       "yahoo_symbol": "TEGA.NS",
       "status": "success",
-      "bars": 2267,
+      "bars": 2268,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -4992,7 +4992,7 @@
       "nse_symbol": "CANHLIFE",
       "yahoo_symbol": "CANHLIFE.NS",
       "status": "success",
-      "bars": 2249,
+      "bars": 2250,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5002,7 +5002,7 @@
       "nse_symbol": "VINATIORGA",
       "yahoo_symbol": "VINATIORGA.NS",
       "status": "success",
-      "bars": 1526,
+      "bars": 1527,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5032,7 +5032,7 @@
       "nse_symbol": "PRUDENT",
       "yahoo_symbol": "PRUDENT.NS",
       "status": "success",
-      "bars": 2118,
+      "bars": 2119,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5052,7 +5052,7 @@
       "nse_symbol": "ESDS",
       "yahoo_symbol": "ESDS.NS",
       "status": "success",
-      "bars": 2617,
+      "bars": 2618,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5122,7 +5122,7 @@
       "nse_symbol": "SCI",
       "yahoo_symbol": "SCI.NS",
       "status": "success",
-      "bars": 2608,
+      "bars": 2609,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5202,7 +5202,7 @@
       "nse_symbol": "TECHNOE",
       "yahoo_symbol": "TECHNOE.NS",
       "status": "success",
-      "bars": 2528,
+      "bars": 2529,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5222,7 +5222,7 @@
       "nse_symbol": "UTIAMC",
       "yahoo_symbol": "UTIAMC.NS",
       "status": "success",
-      "bars": 2426,
+      "bars": 2427,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5232,7 +5232,7 @@
       "nse_symbol": "AARTIPHARM",
       "yahoo_symbol": "AARTIPHARM.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5262,7 +5262,7 @@
       "nse_symbol": "MGL",
       "yahoo_symbol": "MGL.NS",
       "status": "success",
-      "bars": 2410,
+      "bars": 2411,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5272,7 +5272,7 @@
       "nse_symbol": "PCBL",
       "yahoo_symbol": "PCBL.NS",
       "status": "success",
-      "bars": 2568,
+      "bars": 2569,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5332,7 +5332,7 @@
       "nse_symbol": "WHIRLPOOL",
       "yahoo_symbol": "WHIRLPOOL.NS",
       "status": "success",
-      "bars": 2578,
+      "bars": 2579,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5362,7 +5362,7 @@
       "nse_symbol": "CANFINHOME",
       "yahoo_symbol": "CANFINHOME.NS",
       "status": "success",
-      "bars": 2342,
+      "bars": 2343,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5382,7 +5382,7 @@
       "nse_symbol": "IRCON",
       "yahoo_symbol": "IRCON.NS",
       "status": "success",
-      "bars": 2621,
+      "bars": 2622,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5402,7 +5402,7 @@
       "nse_symbol": "JLHL",
       "yahoo_symbol": "JLHL.NS",
       "status": "success",
-      "bars": 1960,
+      "bars": 1961,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5412,7 +5412,7 @@
       "nse_symbol": "TSFINV",
       "yahoo_symbol": "TSFINV.NS",
       "status": "success",
-      "bars": 1039,
+      "bars": 1041,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5472,7 +5472,7 @@
       "nse_symbol": "ELECON",
       "yahoo_symbol": "ELECON.NS",
       "status": "success",
-      "bars": 2532,
+      "bars": 2534,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5492,7 +5492,7 @@
       "nse_symbol": "AVANTIFEED",
       "yahoo_symbol": "AVANTIFEED.NS",
       "status": "success",
-      "bars": 2496,
+      "bars": 2497,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5502,7 +5502,7 @@
       "nse_symbol": "JAINREC",
       "yahoo_symbol": "JAINREC.NS",
       "status": "success",
-      "bars": 2276,
+      "bars": 2277,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5522,7 +5522,7 @@
       "nse_symbol": "TITAGARH",
       "yahoo_symbol": "TITAGARH.NS",
       "status": "success",
-      "bars": 2616,
+      "bars": 2617,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5532,7 +5532,7 @@
       "nse_symbol": "TIPSMUSIC",
       "yahoo_symbol": "TIPSMUSIC.NS",
       "status": "success",
-      "bars": 2524,
+      "bars": 2526,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5542,7 +5542,7 @@
       "nse_symbol": "HOMEFIRST",
       "yahoo_symbol": "HOMEFIRST.NS",
       "status": "success",
-      "bars": 2557,
+      "bars": 2558,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5562,7 +5562,7 @@
       "nse_symbol": "DYNAMATECH",
       "yahoo_symbol": "DYNAMATECH.NS",
       "status": "success",
-      "bars": 1982,
+      "bars": 1984,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5572,7 +5572,7 @@
       "nse_symbol": "UNIMECH",
       "yahoo_symbol": "UNIMECH.NS",
       "status": "success",
-      "bars": 2565,
+      "bars": 2566,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5582,7 +5582,7 @@
       "nse_symbol": "PGHL",
       "yahoo_symbol": "PGHL.NS",
       "status": "success",
-      "bars": 1694,
+      "bars": 1695,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5602,7 +5602,7 @@
       "nse_symbol": "ABLBL",
       "yahoo_symbol": "ABLBL.NS",
       "status": "success",
-      "bars": 2279,
+      "bars": 2280,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5622,7 +5622,7 @@
       "nse_symbol": "WELENT",
       "yahoo_symbol": "WELENT.NS",
       "status": "success",
-      "bars": 1993,
+      "bars": 1994,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5652,7 +5652,7 @@
       "nse_symbol": "JUBLINGREA",
       "yahoo_symbol": "JUBLINGREA.NS",
       "status": "success",
-      "bars": 2435,
+      "bars": 2436,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5662,7 +5662,7 @@
       "nse_symbol": "BBTC",
       "yahoo_symbol": "BBTC.NS",
       "status": "success",
-      "bars": 1655,
+      "bars": 1656,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5712,7 +5712,7 @@
       "nse_symbol": "STAR",
       "yahoo_symbol": "STAR.NS",
       "status": "success",
-      "bars": 2582,
+      "bars": 2584,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5722,7 +5722,7 @@
       "nse_symbol": "SBFC",
       "yahoo_symbol": "SBFC.NS",
       "status": "success",
-      "bars": 2322,
+      "bars": 2324,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5732,7 +5732,7 @@
       "nse_symbol": "MBAPL",
       "yahoo_symbol": "MBAPL.NS",
       "status": "success",
-      "bars": 2171,
+      "bars": 2172,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5762,7 +5762,7 @@
       "nse_symbol": "ELANTAS",
       "yahoo_symbol": "ELANTAS.NS",
       "status": "success",
-      "bars": 541,
+      "bars": 542,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5772,7 +5772,7 @@
       "nse_symbol": "SUDARSCHEM",
       "yahoo_symbol": "SUDARSCHEM.NS",
       "status": "success",
-      "bars": 2411,
+      "bars": 2412,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5792,7 +5792,7 @@
       "nse_symbol": "AAVAS",
       "yahoo_symbol": "AAVAS.NS",
       "status": "success",
-      "bars": 2459,
+      "bars": 2461,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5822,7 +5822,7 @@
       "nse_symbol": "TARIL",
       "yahoo_symbol": "TARIL.NS",
       "status": "success",
-      "bars": 2614,
+      "bars": 2615,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5872,7 +5872,7 @@
       "nse_symbol": "TANLA",
       "yahoo_symbol": "TANLA.NS",
       "status": "success",
-      "bars": 2605,
+      "bars": 2606,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5882,7 +5882,7 @@
       "nse_symbol": "PNGJL",
       "yahoo_symbol": "PNGJL.NS",
       "status": "success",
-      "bars": 2415,
+      "bars": 2416,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5892,7 +5892,7 @@
       "nse_symbol": "APTUS",
       "yahoo_symbol": "APTUS.NS",
       "status": "success",
-      "bars": 2623,
+      "bars": 2624,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5902,7 +5902,7 @@
       "nse_symbol": "RAYMOND",
       "yahoo_symbol": "RAYMOND.NS",
       "status": "success",
-      "bars": 2617,
+      "bars": 2618,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5932,7 +5932,7 @@
       "nse_symbol": "OLECTRA",
       "yahoo_symbol": "OLECTRA.NS",
       "status": "success",
-      "bars": 2594,
+      "bars": 2595,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5952,7 +5952,7 @@
       "nse_symbol": "GPPL",
       "yahoo_symbol": "GPPL.NS",
       "status": "success",
-      "bars": 2588,
+      "bars": 2589,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -5962,7 +5962,7 @@
       "nse_symbol": "SMLMAH",
       "yahoo_symbol": "SMLMAH.NS",
       "status": "success",
-      "bars": 2416,
+      "bars": 2417,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -5982,7 +5982,7 @@
       "nse_symbol": "AUGMONT",
       "yahoo_symbol": "AUGMONT.NS",
       "status": "success",
-      "bars": 2243,
+      "bars": 2244,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6002,7 +6002,7 @@
       "nse_symbol": "GALAXYSURF",
       "yahoo_symbol": "GALAXYSURF.NS",
       "status": "success",
-      "bars": 2209,
+      "bars": 2210,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6012,7 +6012,7 @@
       "nse_symbol": "AXISCADES",
       "yahoo_symbol": "AXISCADES.NS",
       "status": "success",
-      "bars": 2531,
+      "bars": 2532,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6042,7 +6042,7 @@
       "nse_symbol": "AFCONS",
       "yahoo_symbol": "AFCONS.NS",
       "status": "success",
-      "bars": 2608,
+      "bars": 2610,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6052,7 +6052,7 @@
       "nse_symbol": "ESABINDIA",
       "yahoo_symbol": "ESABINDIA.NS",
       "status": "success",
-      "bars": 717,
+      "bars": 718,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6062,7 +6062,7 @@
       "nse_symbol": "THYROCARE",
       "yahoo_symbol": "THYROCARE.NS",
       "status": "success",
-      "bars": 2527,
+      "bars": 2528,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6072,7 +6072,7 @@
       "nse_symbol": "CELLO",
       "yahoo_symbol": "CELLO.NS",
       "status": "success",
-      "bars": 2031,
+      "bars": 2033,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6112,7 +6112,7 @@
       "nse_symbol": "MMTC",
       "yahoo_symbol": "MMTC.NS",
       "status": "success",
-      "bars": 2404,
+      "bars": 2405,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6152,7 +6152,7 @@
       "nse_symbol": "POWERMECH",
       "yahoo_symbol": "POWERMECH.NS",
       "status": "success",
-      "bars": 2154,
+      "bars": 2155,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6192,7 +6192,7 @@
       "nse_symbol": "ENTERO",
       "yahoo_symbol": "ENTERO.NS",
       "status": "success",
-      "bars": 2509,
+      "bars": 2510,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6222,7 +6222,7 @@
       "nse_symbol": "TFCILTD",
       "yahoo_symbol": "TFCILTD.NS",
       "status": "success",
-      "bars": 2547,
+      "bars": 2548,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6232,7 +6232,7 @@
       "nse_symbol": "EUREKAFORB",
       "yahoo_symbol": "EUREKAFORB.NS",
       "status": "success",
-      "bars": 1882,
+      "bars": 1883,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6242,7 +6242,7 @@
       "nse_symbol": "TIMEX",
       "yahoo_symbol": "TIMEX.NS",
       "status": "success",
-      "bars": 2484,
+      "bars": 2486,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6252,7 +6252,7 @@
       "nse_symbol": "SANOFI",
       "yahoo_symbol": "SANOFI.NS",
       "status": "success",
-      "bars": 1743,
+      "bars": 1744,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6272,7 +6272,7 @@
       "nse_symbol": "KAMAHOLD",
       "yahoo_symbol": "KAMAHOLD.NS",
       "status": "success",
-      "bars": 1007,
+      "bars": 1008,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6292,7 +6292,7 @@
       "nse_symbol": "NCC",
       "yahoo_symbol": "NCC.NS",
       "status": "success",
-      "bars": 2617,
+      "bars": 2618,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6312,7 +6312,7 @@
       "nse_symbol": "GENUSPOWER",
       "yahoo_symbol": "GENUSPOWER.NS",
       "status": "success",
-      "bars": 2540,
+      "bars": 2541,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6352,7 +6352,7 @@
       "nse_symbol": "VESUVIUS",
       "yahoo_symbol": "VESUVIUS.NS",
       "status": "success",
-      "bars": 1747,
+      "bars": 1748,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6382,7 +6382,7 @@
       "nse_symbol": "JYOTHYLAB",
       "yahoo_symbol": "JYOTHYLAB.NS",
       "status": "success",
-      "bars": 2522,
+      "bars": 2523,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6422,7 +6422,7 @@
       "nse_symbol": "RHIM",
       "yahoo_symbol": "RHIM.NS",
       "status": "success",
-      "bars": 2155,
+      "bars": 2156,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6432,7 +6432,7 @@
       "nse_symbol": "OMNI",
       "yahoo_symbol": "OMNI.NS",
       "status": "success",
-      "bars": 1982,
+      "bars": 1983,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6442,7 +6442,7 @@
       "nse_symbol": "GRINFRA",
       "yahoo_symbol": "GRINFRA.NS",
       "status": "success",
-      "bars": 1479,
+      "bars": 1480,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6502,7 +6502,7 @@
       "nse_symbol": "AJAXENGG",
       "yahoo_symbol": "AJAXENGG.NS",
       "status": "success",
-      "bars": 1518,
+      "bars": 1519,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6522,7 +6522,7 @@
       "nse_symbol": "PAISALO",
       "yahoo_symbol": "PAISALO.NS",
       "status": "success",
-      "bars": 2488,
+      "bars": 2489,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6562,7 +6562,7 @@
       "nse_symbol": "NEPHROPLUS",
       "yahoo_symbol": "NEPHROPLUS.NS",
       "status": "success",
-      "bars": 1793,
+      "bars": 1794,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6592,7 +6592,7 @@
       "nse_symbol": "CEIGALL",
       "yahoo_symbol": "CEIGALL.NS",
       "status": "success",
-      "bars": 1849,
+      "bars": 1850,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6602,7 +6602,7 @@
       "nse_symbol": "JKLAKSHMI",
       "yahoo_symbol": "JKLAKSHMI.NS",
       "status": "success",
-      "bars": 1936,
+      "bars": 1937,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6652,7 +6652,7 @@
       "nse_symbol": "ORCHPHARMA",
       "yahoo_symbol": "ORCHPHARMA.NS",
       "status": "success",
-      "bars": 2134,
+      "bars": 2135,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6662,7 +6662,7 @@
       "nse_symbol": "OPTIEMUS",
       "yahoo_symbol": "OPTIEMUS.NS",
       "status": "success",
-      "bars": 2245,
+      "bars": 2246,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6672,7 +6672,7 @@
       "nse_symbol": "SHARDAMOTR",
       "yahoo_symbol": "SHARDAMOTR.NS",
       "status": "success",
-      "bars": 2453,
+      "bars": 2454,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6702,7 +6702,7 @@
       "nse_symbol": "INDIASHLTR",
       "yahoo_symbol": "INDIASHLTR.NS",
       "status": "success",
-      "bars": 1396,
+      "bars": 1397,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6712,7 +6712,7 @@
       "nse_symbol": "STARCEMENT",
       "yahoo_symbol": "STARCEMENT.NS",
       "status": "success",
-      "bars": 2106,
+      "bars": 2107,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6722,7 +6722,7 @@
       "nse_symbol": "ACI",
       "yahoo_symbol": "ACI.NS",
       "status": "success",
-      "bars": 2398,
+      "bars": 2399,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6742,7 +6742,7 @@
       "nse_symbol": "TIIL",
       "yahoo_symbol": "TIIL.NS",
       "status": "success",
-      "bars": 1724,
+      "bars": 1725,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6772,7 +6772,7 @@
       "nse_symbol": "BENGALASM",
       "yahoo_symbol": "BENGALASM.NS",
       "status": "success",
-      "bars": 105,
+      "bars": 106,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6792,7 +6792,7 @@
       "nse_symbol": "DODLA",
       "yahoo_symbol": "DODLA.NS",
       "status": "success",
-      "bars": 1799,
+      "bars": 1800,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6812,7 +6812,7 @@
       "nse_symbol": "AVL",
       "yahoo_symbol": "AVL.NS",
       "status": "success",
-      "bars": 2317,
+      "bars": 2318,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6882,7 +6882,7 @@
       "nse_symbol": "RELAXO",
       "yahoo_symbol": "RELAXO.NS",
       "status": "success",
-      "bars": 2316,
+      "bars": 2317,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6892,7 +6892,7 @@
       "nse_symbol": "SONATSOFTW",
       "yahoo_symbol": "SONATSOFTW.NS",
       "status": "success",
-      "bars": 2605,
+      "bars": 2606,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6902,7 +6902,7 @@
       "nse_symbol": "CERA",
       "yahoo_symbol": "CERA.NS",
       "status": "success",
-      "bars": 1609,
+      "bars": 1610,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6912,7 +6912,7 @@
       "nse_symbol": "CAMPUS",
       "yahoo_symbol": "CAMPUS.NS",
       "status": "success",
-      "bars": 2349,
+      "bars": 2350,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6932,7 +6932,7 @@
       "nse_symbol": "DBL",
       "yahoo_symbol": "DBL.NS",
       "status": "success",
-      "bars": 1837,
+      "bars": 1838,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6942,7 +6942,7 @@
       "nse_symbol": "THOMASCOOK",
       "yahoo_symbol": "THOMASCOOK.NS",
       "status": "success",
-      "bars": 2574,
+      "bars": 2576,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -6962,7 +6962,7 @@
       "nse_symbol": "VMART",
       "yahoo_symbol": "VMART.NS",
       "status": "success",
-      "bars": 2387,
+      "bars": 2388,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -6992,7 +6992,7 @@
       "nse_symbol": "KIRLFER",
       "yahoo_symbol": "KIRLFER.NS",
       "status": "success",
-      "bars": 1706,
+      "bars": 1707,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7012,7 +7012,7 @@
       "nse_symbol": "GREENLAM",
       "yahoo_symbol": "GREENLAM.NS",
       "status": "success",
-      "bars": 1425,
+      "bars": 1426,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7022,7 +7022,7 @@
       "nse_symbol": "SHARDACROP",
       "yahoo_symbol": "SHARDACROP.NS",
       "status": "success",
-      "bars": 2397,
+      "bars": 2398,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7032,7 +7032,7 @@
       "nse_symbol": "REDTAPE",
       "yahoo_symbol": "REDTAPE.NS",
       "status": "success",
-      "bars": 2107,
+      "bars": 2108,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7062,7 +7062,7 @@
       "nse_symbol": "NEWGEN",
       "yahoo_symbol": "NEWGEN.NS",
       "status": "success",
-      "bars": 2589,
+      "bars": 2590,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7092,7 +7092,7 @@
       "nse_symbol": "BALAMINES",
       "yahoo_symbol": "BALAMINES.NS",
       "status": "success",
-      "bars": 2293,
+      "bars": 2294,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7102,7 +7102,7 @@
       "nse_symbol": "TRIVENI",
       "yahoo_symbol": "TRIVENI.NS",
       "status": "success",
-      "bars": 2584,
+      "bars": 2585,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7122,7 +7122,7 @@
       "nse_symbol": "WHEELS",
       "yahoo_symbol": "WHEELS.NS",
       "status": "success",
-      "bars": 2354,
+      "bars": 2355,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7132,7 +7132,7 @@
       "nse_symbol": "SFL",
       "yahoo_symbol": "SFL.NS",
       "status": "success",
-      "bars": 1870,
+      "bars": 1871,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7152,7 +7152,7 @@
       "nse_symbol": "VIKRAMSOLR",
       "yahoo_symbol": "VIKRAMSOLR.NS",
       "status": "success",
-      "bars": 2615,
+      "bars": 2616,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7162,7 +7162,7 @@
       "nse_symbol": "SUPRIYA",
       "yahoo_symbol": "SUPRIYA.NS",
       "status": "success",
-      "bars": 2573,
+      "bars": 2574,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7172,7 +7172,7 @@
       "nse_symbol": "SPARC",
       "yahoo_symbol": "SPARC.NS",
       "status": "success",
-      "bars": 2458,
+      "bars": 2459,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7182,7 +7182,7 @@
       "nse_symbol": "POWERICA",
       "yahoo_symbol": "POWERICA.NS",
       "status": "success",
-      "bars": 1854,
+      "bars": 1855,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7202,7 +7202,7 @@
       "nse_symbol": "SMARTWORKS",
       "yahoo_symbol": "SMARTWORKS.NS",
       "status": "success",
-      "bars": 2074,
+      "bars": 2075,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7212,7 +7212,7 @@
       "nse_symbol": "FDC",
       "yahoo_symbol": "FDC.NS",
       "status": "success",
-      "bars": 2305,
+      "bars": 2306,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7222,7 +7222,7 @@
       "nse_symbol": "STYLAMIND",
       "yahoo_symbol": "STYLAMIND.NS",
       "status": "success",
-      "bars": 2082,
+      "bars": 2083,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7252,7 +7252,7 @@
       "nse_symbol": "GULFOILLUB",
       "yahoo_symbol": "GULFOILLUB.NS",
       "status": "success",
-      "bars": 2148,
+      "bars": 2149,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7262,7 +7262,7 @@
       "nse_symbol": "TRANSRAILL",
       "yahoo_symbol": "TRANSRAILL.NS",
       "status": "success",
-      "bars": 2561,
+      "bars": 2562,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7272,7 +7272,7 @@
       "nse_symbol": "SAATVIKGL",
       "yahoo_symbol": "SAATVIKGL.NS",
       "status": "success",
-      "bars": 1722,
+      "bars": 1723,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7282,7 +7282,7 @@
       "nse_symbol": "RCF",
       "yahoo_symbol": "RCF.NS",
       "status": "success",
-      "bars": 2478,
+      "bars": 2479,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7312,7 +7312,7 @@
       "nse_symbol": "TVSSCS",
       "yahoo_symbol": "TVSSCS.NS",
       "status": "success",
-      "bars": 2311,
+      "bars": 2312,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7332,7 +7332,7 @@
       "nse_symbol": "SENORES",
       "yahoo_symbol": "SENORES.NS",
       "status": "success",
-      "bars": 2431,
+      "bars": 2432,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7342,7 +7342,7 @@
       "nse_symbol": "INNOVACAP",
       "yahoo_symbol": "INNOVACAP.NS",
       "status": "success",
-      "bars": 1908,
+      "bars": 1909,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7362,7 +7362,7 @@
       "nse_symbol": "GSFC",
       "yahoo_symbol": "GSFC.NS",
       "status": "success",
-      "bars": 2479,
+      "bars": 2481,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7422,7 +7422,7 @@
       "nse_symbol": "FCL",
       "yahoo_symbol": "FCL.NS",
       "status": "success",
-      "bars": 2624,
+      "bars": 2625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7452,7 +7452,7 @@
       "nse_symbol": "GANESHHOU",
       "yahoo_symbol": "GANESHHOU.NS",
       "status": "success",
-      "bars": 923,
+      "bars": 924,
       "earliest_timestamp": "2026-12-03T03:47:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7492,7 +7492,7 @@
       "nse_symbol": "V2RETAIL",
       "yahoo_symbol": "V2RETAIL.NS",
       "status": "success",
-      "bars": 2613,
+      "bars": 2614,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7532,7 +7532,7 @@
       "nse_symbol": "PRSMJOHNSN",
       "yahoo_symbol": "PRSMJOHNSN.NS",
       "status": "success",
-      "bars": 1439,
+      "bars": 1440,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7592,7 +7592,7 @@
       "nse_symbol": "SIS",
       "yahoo_symbol": "SIS.NS",
       "status": "success",
-      "bars": 1971,
+      "bars": 1972,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7602,7 +7602,7 @@
       "nse_symbol": "AARTIDRUGS",
       "yahoo_symbol": "AARTIDRUGS.NS",
       "status": "success",
-      "bars": 2567,
+      "bars": 2568,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7612,7 +7612,7 @@
       "nse_symbol": "CARERATING",
       "yahoo_symbol": "CARERATING.NS",
       "status": "success",
-      "bars": 2128,
+      "bars": 2129,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7622,7 +7622,7 @@
       "nse_symbol": "CSBBANK",
       "yahoo_symbol": "CSBBANK.NS",
       "status": "success",
-      "bars": 2336,
+      "bars": 2337,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7682,7 +7682,7 @@
       "nse_symbol": "IFBIND",
       "yahoo_symbol": "IFBIND.NS",
       "status": "success",
-      "bars": 1734,
+      "bars": 1735,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7692,7 +7692,7 @@
       "nse_symbol": "SUNTECK",
       "yahoo_symbol": "SUNTECK.NS",
       "status": "success",
-      "bars": 1922,
+      "bars": 1924,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7702,7 +7702,7 @@
       "nse_symbol": "GUJTHEM",
       "yahoo_symbol": "GUJTHEM.NS",
       "status": "success",
-      "bars": 1251,
+      "bars": 1252,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7752,7 +7752,7 @@
       "nse_symbol": "RUSTOMJEE",
       "yahoo_symbol": "RUSTOMJEE.NS",
       "status": "success",
-      "bars": 818,
+      "bars": 819,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7762,7 +7762,7 @@
       "nse_symbol": "STYLEBAAZA",
       "yahoo_symbol": "STYLEBAAZA.NS",
       "status": "success",
-      "bars": 2542,
+      "bars": 2543,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7782,7 +7782,7 @@
       "nse_symbol": "AGIIL",
       "yahoo_symbol": "AGIIL.NS",
       "status": "success",
-      "bars": 2034,
+      "bars": 2035,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7812,7 +7812,7 @@
       "nse_symbol": "DPABHUSHAN",
       "yahoo_symbol": "DPABHUSHAN.NS",
       "status": "success",
-      "bars": 1341,
+      "bars": 1342,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7822,7 +7822,7 @@
       "nse_symbol": "TEMPSENS",
       "yahoo_symbol": "TEMPSENS.NS",
       "status": "success",
-      "bars": 2570,
+      "bars": 2572,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7842,7 +7842,7 @@
       "nse_symbol": "EMUDHRA",
       "yahoo_symbol": "EMUDHRA.NS",
       "status": "success",
-      "bars": 1711,
+      "bars": 1712,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7852,7 +7852,7 @@
       "nse_symbol": "PICCADIL",
       "yahoo_symbol": "PICCADIL.NS",
       "status": "success",
-      "bars": 2372,
+      "bars": 2373,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7862,7 +7862,7 @@
       "nse_symbol": "ARVINDFASN",
       "yahoo_symbol": "ARVINDFASN.NS",
       "status": "success",
-      "bars": 2531,
+      "bars": 2533,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7872,7 +7872,7 @@
       "nse_symbol": "SMSPHARMA",
       "yahoo_symbol": "SMSPHARMA.NS",
       "status": "success",
-      "bars": 2338,
+      "bars": 2339,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7912,7 +7912,7 @@
       "nse_symbol": "PILANIINVS",
       "yahoo_symbol": "PILANIINVS.NS",
       "status": "success",
-      "bars": 805,
+      "bars": 806,
       "earliest_timestamp": "2026-12-03T03:50:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -7962,7 +7962,7 @@
       "nse_symbol": "JUNIPER",
       "yahoo_symbol": "JUNIPER.NS",
       "status": "success",
-      "bars": 1576,
+      "bars": 1577,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -7972,7 +7972,7 @@
       "nse_symbol": "MSTCLTD",
       "yahoo_symbol": "MSTCLTD.NS",
       "status": "success",
-      "bars": 2319,
+      "bars": 2320,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8002,7 +8002,7 @@
       "nse_symbol": "SURYAROSNI",
       "yahoo_symbol": "SURYAROSNI.NS",
       "status": "success",
-      "bars": 2143,
+      "bars": 2144,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8012,7 +8012,7 @@
       "nse_symbol": "SHAKTIPUMP",
       "yahoo_symbol": "SHAKTIPUMP.NS",
       "status": "success",
-      "bars": 2620,
+      "bars": 2621,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8042,7 +8042,7 @@
       "nse_symbol": "DALMIASUG",
       "yahoo_symbol": "DALMIASUG.NS",
       "status": "success",
-      "bars": 2462,
+      "bars": 2464,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8062,7 +8062,7 @@
       "nse_symbol": "GHCL",
       "yahoo_symbol": "GHCL.NS",
       "status": "success",
-      "bars": 2476,
+      "bars": 2477,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8072,7 +8072,7 @@
       "nse_symbol": "KPL",
       "yahoo_symbol": "KPL.NS",
       "status": "success",
-      "bars": 2089,
+      "bars": 2090,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8102,7 +8102,7 @@
       "nse_symbol": "YASHO",
       "yahoo_symbol": "YASHO.NS",
       "status": "success",
-      "bars": 1702,
+      "bars": 1704,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8112,7 +8112,7 @@
       "nse_symbol": "RPGLIFE",
       "yahoo_symbol": "RPGLIFE.NS",
       "status": "success",
-      "bars": 896,
+      "bars": 897,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8122,7 +8122,7 @@
       "nse_symbol": "CMRGREEN",
       "yahoo_symbol": "CMRGREEN.NS",
       "status": "success",
-      "bars": 1964,
+      "bars": 1966,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8142,7 +8142,7 @@
       "nse_symbol": "SWARAJENG",
       "yahoo_symbol": "SWARAJENG.NS",
       "status": "success",
-      "bars": 1365,
+      "bars": 1366,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8182,7 +8182,7 @@
       "nse_symbol": "SUBROS",
       "yahoo_symbol": "SUBROS.NS",
       "status": "success",
-      "bars": 1666,
+      "bars": 1667,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8212,7 +8212,7 @@
       "nse_symbol": "DEEDEV",
       "yahoo_symbol": "DEEDEV.NS",
       "status": "success",
-      "bars": 2344,
+      "bars": 2346,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8232,7 +8232,7 @@
       "nse_symbol": "JSFB",
       "yahoo_symbol": "JSFB.NS",
       "status": "success",
-      "bars": 1973,
+      "bars": 1974,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8252,7 +8252,7 @@
       "nse_symbol": "CCAVENUE",
       "yahoo_symbol": "CCAVENUE.NS",
       "status": "success",
-      "bars": 2558,
+      "bars": 2560,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8262,7 +8262,7 @@
       "nse_symbol": "SGFIN",
       "yahoo_symbol": "SGFIN.NS",
       "status": "success",
-      "bars": 2409,
+      "bars": 2411,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8282,7 +8282,7 @@
       "nse_symbol": "GUFICBIO",
       "yahoo_symbol": "GUFICBIO.NS",
       "status": "success",
-      "bars": 1521,
+      "bars": 1522,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8292,7 +8292,7 @@
       "nse_symbol": "AGI",
       "yahoo_symbol": "AGI.NS",
       "status": "success",
-      "bars": 2363,
+      "bars": 2364,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8302,7 +8302,7 @@
       "nse_symbol": "RAYMONDREL",
       "yahoo_symbol": "RAYMONDREL.NS",
       "status": "success",
-      "bars": 2434,
+      "bars": 2435,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8322,7 +8322,7 @@
       "nse_symbol": "AVANTEL",
       "yahoo_symbol": "AVANTEL.NS",
       "status": "success",
-      "bars": 2520,
+      "bars": 2522,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8342,7 +8342,7 @@
       "nse_symbol": "DHANUKA",
       "yahoo_symbol": "DHANUKA.NS",
       "status": "success",
-      "bars": 1412,
+      "bars": 1413,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8352,7 +8352,7 @@
       "nse_symbol": "PTC",
       "yahoo_symbol": "PTC.NS",
       "status": "success",
-      "bars": 2612,
+      "bars": 2613,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8362,7 +8362,7 @@
       "nse_symbol": "BANSALWIRE",
       "yahoo_symbol": "BANSALWIRE.NS",
       "status": "success",
-      "bars": 1979,
+      "bars": 1980,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8382,7 +8382,7 @@
       "nse_symbol": "TCPLPACK",
       "yahoo_symbol": "TCPLPACK.NS",
       "status": "success",
-      "bars": 1369,
+      "bars": 1370,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8402,7 +8402,7 @@
       "nse_symbol": "NORTHARC",
       "yahoo_symbol": "NORTHARC.NS",
       "status": "success",
-      "bars": 2432,
+      "bars": 2433,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8412,7 +8412,7 @@
       "nse_symbol": "DEEPINDS",
       "yahoo_symbol": "DEEPINDS.NS",
       "status": "success",
-      "bars": 2189,
+      "bars": 2191,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8442,7 +8442,7 @@
       "nse_symbol": "SOTL",
       "yahoo_symbol": "SOTL.NS",
       "status": "success",
-      "bars": 2196,
+      "bars": 2197,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8452,7 +8452,7 @@
       "nse_symbol": "TATVA",
       "yahoo_symbol": "TATVA.NS",
       "status": "success",
-      "bars": 2224,
+      "bars": 2225,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8482,7 +8482,7 @@
       "nse_symbol": "ELECTCAST",
       "yahoo_symbol": "ELECTCAST.NS",
       "status": "success",
-      "bars": 2611,
+      "bars": 2612,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8492,7 +8492,7 @@
       "nse_symbol": "VENUSPIPES",
       "yahoo_symbol": "VENUSPIPES.NS",
       "status": "success",
-      "bars": 2418,
+      "bars": 2420,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8502,7 +8502,7 @@
       "nse_symbol": "ASHAPURMIN",
       "yahoo_symbol": "ASHAPURMIN.NS",
       "status": "success",
-      "bars": 2417,
+      "bars": 2419,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8542,7 +8542,7 @@
       "nse_symbol": "MHRIL",
       "yahoo_symbol": "MHRIL.NS",
       "status": "success",
-      "bars": 2119,
+      "bars": 2120,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8552,7 +8552,7 @@
       "nse_symbol": "ORIENTELEC",
       "yahoo_symbol": "ORIENTELEC.NS",
       "status": "success",
-      "bars": 1969,
+      "bars": 1970,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8692,7 +8692,7 @@
       "nse_symbol": "TARC",
       "yahoo_symbol": "TARC.NS",
       "status": "success",
-      "bars": 1624,
+      "bars": 1625,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8752,7 +8752,7 @@
       "nse_symbol": "SYMPHONY",
       "yahoo_symbol": "SYMPHONY.NS",
       "status": "success",
-      "bars": 1537,
+      "bars": 1538,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8802,7 +8802,7 @@
       "nse_symbol": "PACEDIGITK",
       "yahoo_symbol": "PACEDIGITK.NS",
       "status": "success",
-      "bars": 2364,
+      "bars": 2365,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8872,7 +8872,7 @@
       "nse_symbol": "STEELCAS",
       "yahoo_symbol": "STEELCAS.NS",
       "status": "success",
-      "bars": 1289,
+      "bars": 1290,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8882,7 +8882,7 @@
       "nse_symbol": "SEAMECLTD",
       "yahoo_symbol": "SEAMECLTD.NS",
       "status": "success",
-      "bars": 1898,
+      "bars": 1899,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -8922,7 +8922,7 @@
       "nse_symbol": "AHLUCONT",
       "yahoo_symbol": "AHLUCONT.NS",
       "status": "success",
-      "bars": 2416,
+      "bars": 2418,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8932,7 +8932,7 @@
       "nse_symbol": "PITTIENG",
       "yahoo_symbol": "PITTIENG.NS",
       "status": "success",
-      "bars": 1747,
+      "bars": 1749,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8942,7 +8942,7 @@
       "nse_symbol": "MMFL",
       "yahoo_symbol": "MMFL.NS",
       "status": "success",
-      "bars": 2274,
+      "bars": 2275,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -8972,7 +8972,7 @@
       "nse_symbol": "HERITGFOOD",
       "yahoo_symbol": "HERITGFOOD.NS",
       "status": "success",
-      "bars": 2061,
+      "bars": 2062,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9012,7 +9012,7 @@
       "nse_symbol": "UNICHEMLAB",
       "yahoo_symbol": "UNICHEMLAB.NS",
       "status": "success",
-      "bars": 899,
+      "bars": 900,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9022,7 +9022,7 @@
       "nse_symbol": "GRAUWEIL",
       "yahoo_symbol": "GRAUWEIL.NS",
       "status": "success",
-      "bars": 1181,
+      "bars": 1182,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9032,7 +9032,7 @@
       "nse_symbol": "JTEKTINDIA",
       "yahoo_symbol": "JTEKTINDIA.NS",
       "status": "success",
-      "bars": 1173,
+      "bars": 1174,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9062,7 +9062,7 @@
       "nse_symbol": "SASKEN",
       "yahoo_symbol": "SASKEN.NS",
       "status": "success",
-      "bars": 2095,
+      "bars": 2096,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9082,7 +9082,7 @@
       "nse_symbol": "JAYKAY",
       "yahoo_symbol": "JAYKAY.NS",
       "status": "success",
-      "bars": 2332,
+      "bars": 2333,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9092,7 +9092,7 @@
       "nse_symbol": "VSTIND",
       "yahoo_symbol": "VSTIND.NS",
       "status": "success",
-      "bars": 2071,
+      "bars": 2072,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9102,7 +9102,7 @@
       "nse_symbol": "INDRAMEDCO",
       "yahoo_symbol": "INDRAMEDCO.NS",
       "status": "success",
-      "bars": 1795,
+      "bars": 1796,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9112,7 +9112,7 @@
       "nse_symbol": "RSYSTEMS",
       "yahoo_symbol": "RSYSTEMS.NS",
       "status": "success",
-      "bars": 2450,
+      "bars": 2451,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9122,7 +9122,7 @@
       "nse_symbol": "ADVENZYMES",
       "yahoo_symbol": "ADVENZYMES.NS",
       "status": "success",
-      "bars": 1935,
+      "bars": 1937,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9142,7 +9142,7 @@
       "nse_symbol": "HIKAL",
       "yahoo_symbol": "HIKAL.NS",
       "status": "success",
-      "bars": 2127,
+      "bars": 2128,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9162,7 +9162,7 @@
       "nse_symbol": "WEBELSOLAR",
       "yahoo_symbol": "WEBELSOLAR.NS",
       "status": "success",
-      "bars": 2612,
+      "bars": 2613,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9182,7 +9182,7 @@
       "nse_symbol": "STYRENIX",
       "yahoo_symbol": "STYRENIX.NS",
       "status": "success",
-      "bars": 1803,
+      "bars": 1804,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9192,7 +9192,7 @@
       "nse_symbol": "PNCINFRA",
       "yahoo_symbol": "PNCINFRA.NS",
       "status": "success",
-      "bars": 2581,
+      "bars": 2582,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9212,7 +9212,7 @@
       "nse_symbol": "POLYPLEX",
       "yahoo_symbol": "POLYPLEX.NS",
       "status": "success",
-      "bars": 1795,
+      "bars": 1796,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9222,7 +9222,7 @@
       "nse_symbol": "RML",
       "yahoo_symbol": "RML.NS",
       "status": "success",
-      "bars": 1097,
+      "bars": 1098,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9242,7 +9242,7 @@
       "nse_symbol": "NFL",
       "yahoo_symbol": "NFL.NS",
       "status": "success",
-      "bars": 2209,
+      "bars": 2211,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9262,7 +9262,7 @@
       "nse_symbol": "ARVSMART",
       "yahoo_symbol": "ARVSMART.NS",
       "status": "success",
-      "bars": 2082,
+      "bars": 2083,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9292,7 +9292,7 @@
       "nse_symbol": "EIEL",
       "yahoo_symbol": "EIEL.NS",
       "status": "success",
-      "bars": 2490,
+      "bars": 2491,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9302,7 +9302,7 @@
       "nse_symbol": "ASHOKA",
       "yahoo_symbol": "ASHOKA.NS",
       "status": "success",
-      "bars": 2466,
+      "bars": 2467,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9312,7 +9312,7 @@
       "nse_symbol": "PREMEXPLN",
       "yahoo_symbol": "PREMEXPLN.NS",
       "status": "success",
-      "bars": 1952,
+      "bars": 1953,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9332,7 +9332,7 @@
       "nse_symbol": "SANDHAR",
       "yahoo_symbol": "SANDHAR.NS",
       "status": "success",
-      "bars": 2245,
+      "bars": 2246,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9362,7 +9362,7 @@
       "nse_symbol": "BLSE",
       "yahoo_symbol": "BLSE.NS",
       "status": "success",
-      "bars": 1978,
+      "bars": 1979,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9392,7 +9392,7 @@
       "nse_symbol": "HINDOILEXP",
       "yahoo_symbol": "HINDOILEXP.NS",
       "status": "success",
-      "bars": 2303,
+      "bars": 2304,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9402,7 +9402,7 @@
       "nse_symbol": "SEIL",
       "yahoo_symbol": "SEIL.NS",
       "status": "success",
-      "bars": 852,
+      "bars": 854,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9422,7 +9422,7 @@
       "nse_symbol": "JUBLCPL",
       "yahoo_symbol": "JUBLCPL.NS",
       "status": "success",
-      "bars": 532,
+      "bars": 533,
       "earliest_timestamp": "2026-12-03T03:47:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9432,7 +9432,7 @@
       "nse_symbol": "HIRECT",
       "yahoo_symbol": "HIRECT.NS",
       "status": "success",
-      "bars": 1525,
+      "bars": 1526,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9442,7 +9442,7 @@
       "nse_symbol": "WINDMACHIN",
       "yahoo_symbol": "WINDMACHIN.NS",
       "status": "success",
-      "bars": 1185,
+      "bars": 1186,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9452,7 +9452,7 @@
       "nse_symbol": "GATEWAY",
       "yahoo_symbol": "GATEWAY.NS",
       "status": "success",
-      "bars": 2432,
+      "bars": 2433,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9462,7 +9462,7 @@
       "nse_symbol": "NACLIND",
       "yahoo_symbol": "NACLIND.NS",
       "status": "success",
-      "bars": 2098,
+      "bars": 2099,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9472,7 +9472,7 @@
       "nse_symbol": "VSTTILLERS",
       "yahoo_symbol": "VSTTILLERS.NS",
       "status": "success",
-      "bars": 1964,
+      "bars": 1965,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9482,7 +9482,7 @@
       "nse_symbol": "AEROPLANE",
       "yahoo_symbol": "AEROPLANE.NS",
       "status": "success",
-      "bars": 2170,
+      "bars": 2171,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9492,7 +9492,7 @@
       "nse_symbol": "INDSWFTLAB",
       "yahoo_symbol": "INDSWFTLAB.NS",
       "status": "success",
-      "bars": 2178,
+      "bars": 2180,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9512,7 +9512,7 @@
       "nse_symbol": "HLEGLAS",
       "yahoo_symbol": "HLEGLAS.NS",
       "status": "success",
-      "bars": 1912,
+      "bars": 1913,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9562,7 +9562,7 @@
       "nse_symbol": "WELSPLSOL",
       "yahoo_symbol": "WELSPLSOL.NS",
       "status": "success",
-      "bars": 1492,
+      "bars": 1493,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9582,7 +9582,7 @@
       "nse_symbol": "KNRCON",
       "yahoo_symbol": "KNRCON.NS",
       "status": "success",
-      "bars": 2446,
+      "bars": 2447,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9612,7 +9612,7 @@
       "nse_symbol": "SATIN",
       "yahoo_symbol": "SATIN.NS",
       "status": "success",
-      "bars": 2251,
+      "bars": 2252,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9632,7 +9632,7 @@
       "nse_symbol": "AJMERA",
       "yahoo_symbol": "AJMERA.NS",
       "status": "success",
-      "bars": 1933,
+      "bars": 1935,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9652,7 +9652,7 @@
       "nse_symbol": "RELTD",
       "yahoo_symbol": "RELTD.NS",
       "status": "success",
-      "bars": 877,
+      "bars": 878,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9662,7 +9662,7 @@
       "nse_symbol": "ANTELOPUS",
       "yahoo_symbol": "ANTELOPUS.NS",
       "status": "success",
-      "bars": 2061,
+      "bars": 2063,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9682,7 +9682,7 @@
       "nse_symbol": "RAMCOIND",
       "yahoo_symbol": "RAMCOIND.NS",
       "status": "success",
-      "bars": 1535,
+      "bars": 1536,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9692,7 +9692,7 @@
       "nse_symbol": "ROUTE",
       "yahoo_symbol": "ROUTE.NS",
       "status": "success",
-      "bars": 2311,
+      "bars": 2312,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9702,7 +9702,7 @@
       "nse_symbol": "PANAMAPET",
       "yahoo_symbol": "PANAMAPET.NS",
       "status": "success",
-      "bars": 2152,
+      "bars": 2153,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9712,7 +9712,7 @@
       "nse_symbol": "ALEMBICLTD",
       "yahoo_symbol": "ALEMBICLTD.NS",
       "status": "success",
-      "bars": 2333,
+      "bars": 2334,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9732,7 +9732,7 @@
       "nse_symbol": "APCOTEXIND",
       "yahoo_symbol": "APCOTEXIND.NS",
       "status": "success",
-      "bars": 2220,
+      "bars": 2221,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9742,7 +9742,7 @@
       "nse_symbol": "NILKAMAL",
       "yahoo_symbol": "NILKAMAL.NS",
       "status": "success",
-      "bars": 2224,
+      "bars": 2225,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9752,7 +9752,7 @@
       "nse_symbol": "CRIZAC",
       "yahoo_symbol": "CRIZAC.NS",
       "status": "success",
-      "bars": 1971,
+      "bars": 1973,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9782,7 +9782,7 @@
       "nse_symbol": "AUTOAXLES",
       "yahoo_symbol": "AUTOAXLES.NS",
       "status": "success",
-      "bars": 1241,
+      "bars": 1242,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9822,7 +9822,7 @@
       "nse_symbol": "HEIDELBERG",
       "yahoo_symbol": "HEIDELBERG.NS",
       "status": "success",
-      "bars": 1779,
+      "bars": 1780,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9832,7 +9832,7 @@
       "nse_symbol": "SHRINGARMS",
       "yahoo_symbol": "SHRINGARMS.NS",
       "status": "success",
-      "bars": 2360,
+      "bars": 2361,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9872,7 +9872,7 @@
       "nse_symbol": "NINSYS",
       "yahoo_symbol": "NINSYS.NS",
       "status": "success",
-      "bars": 1682,
+      "bars": 1683,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -9932,7 +9932,7 @@
       "nse_symbol": "TASTYBITE",
       "yahoo_symbol": "TASTYBITE.NS",
       "status": "success",
-      "bars": 803,
+      "bars": 804,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
@@ -9972,7 +9972,7 @@
       "nse_symbol": "SPAL",
       "yahoo_symbol": "SPAL.NS",
       "status": "success",
-      "bars": 2447,
+      "bars": 2448,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T09:59:00Z",
       "error": null
@@ -10002,7 +10002,7 @@
       "nse_symbol": "VAIBHAVGBL",
       "yahoo_symbol": "VAIBHAVGBL.NS",
       "status": "success",
-      "bars": 2390,
+      "bars": 2391,
       "earliest_timestamp": "2026-12-03T03:45:00Z",
       "latest_timestamp": "2026-12-11T10:00:00Z",
       "error": null
