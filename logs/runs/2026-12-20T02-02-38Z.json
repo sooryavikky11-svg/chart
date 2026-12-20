@@ -1,0 +1,100 @@
+{
+  "failed_feeds": 2,
+  "feed_count": 6,
+  "feeds": [
+    {
+      "bars_fetched": 0,
+      "bars_inserted": 0,
+      "bars_updated": 0,
+      "duration_seconds": 502.545,
+      "earliest_timestamp": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "files_written": 0,
+      "latest_timestamp": null,
+      "name": "eurusd",
+      "provider": "dukascopy",
+      "status": "failed",
+      "symbol": "EURUSD"
+    },
+    {
+      "bars_fetched": 0,
+      "bars_inserted": 0,
+      "bars_updated": 0,
+      "duration_seconds": 55.768,
+      "earliest_timestamp": null,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "files_written": 0,
+      "latest_timestamp": null,
+      "name": "xauusd",
+      "provider": "dukascopy",
+      "status": "failed",
+      "symbol": "XAUUSD"
+    },
+    {
+      "bars_fetched": 9894,
+      "bars_inserted": 1,
+      "bars_updated": 0,
+      "duration_seconds": 0.579,
+      "earliest_timestamp": "2026-12-10T00:00:00+00:00",
+      "error": null,
+      "files_written": 1,
+      "latest_timestamp": "2026-12-18T23:59:00+00:00",
+      "name": "eurusd",
+      "provider": "yahoo",
+      "status": "success",
+      "symbol": "EURUSD=X"
+    },
+    {
+      "bars_fetched": 7885,
+      "bars_inserted": 0,
+      "bars_updated": 1,
+      "duration_seconds": 0.681,
+      "earliest_timestamp": "2026-12-11T05:00:00+00:00",
+      "error": null,
+      "files_written": 1,
+      "latest_timestamp": "2026-12-18T21:59:00+00:00",
+      "name": "gold_futures",
+      "provider": "yahoo",
+      "status": "success",
+      "symbol": "GC=F"
+    },
+    {
+      "bars_fetched": 2626,
+      "bars_inserted": 0,
+      "bars_updated": 0,
+      "duration_seconds": 0.579,
+      "earliest_timestamp": "2026-12-10T03:45:00+00:00",
+      "error": null,
+      "files_written": 0,
+      "latest_timestamp": "2026-12-18T10:00:00+00:00",
+      "name": "nifty_50_spot",
+      "provider": "yahoo",
+      "status": "success",
+      "symbol": "^NSEI"
+    },
+    {
+      "bars_fetched": 2928,
+      "bars_inserted": 1,
+      "bars_updated": 0,
+      "duration_seconds": 0.58,
+      "earliest_timestamp": "2026-12-10T00:29:00+00:00",
+      "error": null,
+      "files_written": 1,
+      "latest_timestamp": "2026-12-18T23:59:00+00:00",
+      "name": "usdinr",
+      "provider": "yahoo",
+      "status": "success",
+      "symbol": "USDINR=X"
+    }
+  ],
+  "run_completed_utc": "2026-12-20T02:11:00.607562+00:00",
+  "run_started_utc": "2026-12-20T02:02:38.056540+00:00",
+  "status": "partial_failure",
+  "successful_feeds": 4,
+  "totals": {
+    "bars_fetched": 23333,
+    "bars_inserted": 2,
+    "bars_updated": 1,
+    "files_written": 3
+  }
+}
